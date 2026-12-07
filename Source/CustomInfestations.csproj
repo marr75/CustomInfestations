@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CustomInfestations</AssemblyName>
+    <RootNamespace>CustomInfestations</RootNamespace>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="XmlExtensions" HintPath="$(WorkshopDir)\2574315206\1.7\Assemblies\XmlExtensions.dll" Private="false" WorkshopId="2574315206" />
+  </ItemGroup>
+</Project>

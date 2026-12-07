@@ -107,7 +107,7 @@ public static class MyInfestationCellFinder {
             _ => 1.0f,
         };
 
-        var brightness = map.glowGrid.GameGlowAt(cell);
+        var brightness = map.glowGrid.GroundGlowAt(cell);
         var brightnessFactor = 1.0f - (Mathf.InverseLerp(0f, Settings.BrightestLightClamp, brightness) * Settings.MaximumLightAttenuation);
         if (brightnessFactor <= 0)
             return 0f;

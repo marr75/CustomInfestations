@@ -1,5 +1,10 @@
 bin/
 obj/
+.vs/
+.idea/
+*.user
+*.DotSettings.user
+/1.7/Assemblies/
 /packages/
 riderModule.iml
 /_ReSharper.Caches/

@@ -6,7 +6,33 @@
     <li>1.4</li>
   </supportedVersions>
   <packageId>whitespacekilla.CustomInfestations</packageId>
-  <description>A variety of options to customize infestations.</description>
+  <description>[h2][i]Why did I make this?[/i][/h2]
+I had a few separate infestation mods with different approaches installed. None of them changed much about infestations but some introduced bloat to do it. None of them gave you a lot of customization, i.e. they introduced new flooring types, a new lighting cutoff, or always forbid infestations on buildings. I wanted one mod with configurable options for infestations so I made one.
+
+[h2]Available Options[/h2]
+- Forbid infestations on buildings.
+- Forbid infestations on any terrain matching "NoInfestation" tag, with options to apply tag to "hardy" vanilla flooring. Easy patching for modded flooring.
+- Customize the minimum distance from a colony building.
+- Customize the smallest enclosed area.
+- Customize the minimum "Infestation Score" considered.
+- Customize the light level at which infestations are possible.
+- Customize the light level  at which infestations are possible but less likely.
+- Customize the minimum and maximum temperature an infestation can spawn.
+- Customize the temperature range at which infestations are possible but less likely.
+
+The default options leave infestation scoring at vanilla configuration. All values except for forbidden flooring types update live so you can experiment.
+
+[h2]Performance[/h2]
+Optimized the performance of the "Draw Infestation Chance" debug option. It was calculating the score for cells twice and calling inefficient rendering code.
+
+[h2]Bugfixes[/h2]
+Fixed significant bugs in the "Draw Infestation Chance" debug option. It was not updating the render infestation chance for cells that no longer had any infestation chance.
+
+[h2]Compatibility[/h2]
+This mod uses Harmony to replace InfestationCellFinder.GetScoreAt, InfestationCellFinder.DebugDraw, and prefix CompSpawnerHives.CanSpawnHiveAt. It may conflict with other mods that do the same. Those methods have not changed in several versions of RimWorld so I would expect this mod to continue to work through updates.
+
+[h2]Source Code[/h2]
+[url=https://github.com/marr75/CustomInfestations]Available on github[/url]</description>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
